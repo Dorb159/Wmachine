@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "WMachine",
+    "slug": "WMachine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "WMachine",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/images/WMachine.png",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/WMachine.png"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "icon": "./assets/images/WMachine.png"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
